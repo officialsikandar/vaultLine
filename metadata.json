@@ -1,0 +1,6 @@
+{
+  "name": "VaultLine",
+  "description": "Instant private chat rooms with password-protected share links, unique guest URLs, and real-time history synchronization.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
